@@ -328,3 +328,6 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.01e
   .timeline { padding-left: 26px; }
   .timeline-dot { left: -27px; }
 }
+
+/* Sarthi Speak founder card */
+.feature-card .role-bullets { margin: 4px 0 18px; }
